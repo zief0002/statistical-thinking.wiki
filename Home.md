@@ -3,13 +3,26 @@ This is the changelog for *Statistical Thinking: A Simulation Approach to Modeli
 
 # Version 1 (Light Blue)
 
+Written in Summer 2013.
+
+- Three Units:
+  + Modeling & Simulation
+  + Comparing Groups
+  + Sampling & Estimation
+
 # Version 2 (Dark Blue)
 
 # Version 3 (Red)
 
 # Version 4 (Yellow)
 
-# Lab Manual: Version 5 (Green)
+Updated in June 2017. Changes include:
+
+- Removed all readings from the in-class activities (Lab Manual) and placed on website https://zief0002.github.io/statistical-thinking/
+- Separated activities into five major units (instead of three) for better cohesion
+
+
+# Version 4.1 (Green)
 
 Updated in August 2018. Changes include:
 - *Racial Disparities:* Updated to use 2017 data from Minneapolis. Obtained data from the [Minneapolis Police Department Dashboard](https://www.insidempd.com/datadashboard/)
