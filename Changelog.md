@@ -14,7 +14,10 @@ Written in Summer 2013.
 
 Updated Summer 2015. Changes include:
 
-- 
+- Removed *One-Son and One-of-Each* activity. Moved to reading.
+- Split *Pregnancy Tests* activity into two activities. The first was simulating accuracy of the test (Unit 1). The second was related to false negatives and false positives (Unit 3).
+- Adapted readings.
+- Fixed typos and grammatical issues.
 
 # Version 3 (Red)
 
